@@ -28,6 +28,13 @@
 <code>➜ MediVault: Secure health records platform with JWT-based RBAC & SHA-256 encryption</code><br>
 <br />
 
+**Open Source**
+<br />
+
+<code>➜ [StellarRoute](https://github.com/StellarRoute/StellarRoute/pulls?q=is%3Apr+author%3ARoshan-w): card features, CI fixes and test repairs</code><br>
+<code>➜ [n8n](https://github.com/n8n-io/n8n/pulls?q=is%3Apr+author%3ARoshan-w): per-item parameter fixes in DynamoDB, Salesforce, Elasticsearch, Supabase, Intercom and Notion nodes</code><br>
+<br />
+
 **Achievements**
 <br />
 
